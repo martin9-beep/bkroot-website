@@ -1,0 +1,15 @@
+{
+  "name": "BKroot AI Software Solutions",
+  "short_name": "BKroot",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f2b45",
+  "theme_color": "#0f2b45",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Before publishing: replace https://YOUR-VERIFIED-DOMAIN.example with BKroot's real domain and save as sitemap.xml. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-VERIFIED-DOMAIN.example/</loc></url>
+  <url><loc>https://YOUR-VERIFIED-DOMAIN.example/course.html</loc></url>
+  <url><loc>https://YOUR-VERIFIED-DOMAIN.example/career.html</loc></url>
+  <url><loc>https://YOUR-VERIFIED-DOMAIN.example/student-guidance.html</loc></url>
+</urlset>

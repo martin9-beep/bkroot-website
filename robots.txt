@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# After creating sitemap.xml from sitemap.xml.template, add:
+# Sitemap: https://YOUR-VERIFIED-DOMAIN.example/sitemap.xml
